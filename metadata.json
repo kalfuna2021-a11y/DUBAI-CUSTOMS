@@ -1,0 +1,8 @@
+{
+  "name": "المستشار الذكي",
+  "description": "المنظومة الذكية المتكاملة لاستشارات ودعم موظفي الجمارك.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}

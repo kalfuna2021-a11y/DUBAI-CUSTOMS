@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المستشار الذكي - منظومة الذكاء الجمركي الموحدة</title>
+    <link rel="icon" type="image/png" href="https://www.dubaicustoms.gov.ae/en/PublishingImages/DubaiCustomsLogo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        :root {
+            --navy: #0B2C3D;
+            --turquoise: #1FA4A9;
+            --light-gray: #F8FAFC;
+            --gold: #C9A24D;
+            --white: #FFFFFF;
+            --accent-blue: #3b82f6;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--light-gray);
+            background-image: 
+                radial-gradient(var(--navy) 0.5px, transparent 0.5px),
+                linear-gradient(to right, rgba(11, 44, 61, 0.01) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(11, 44, 61, 0.01) 1px, transparent 1px);
+            background-size: 60px 60px, 120px 120px, 120px 120px;
+            background-attachment: fixed;
+            color: var(--navy);
+            overflow-x: hidden;
+        }
+        
+        .custom-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: rgba(11, 44, 61, 0.1);
+            border-radius: 20px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: var(--gold);
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 20px 40px -10px rgba(11, 44, 61, 0.05);
+        }
+
+        .card-neo {
+            background: var(--white);
+            border: 1px solid rgba(11, 44, 61, 0.05);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.04);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-neo:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px -15px rgba(11, 44, 61, 0.1);
+            border-color: var(--turquoise);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        .animate-float {
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@0.453.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "qrcode": "https://esm.sh/qrcode@^1.5.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
